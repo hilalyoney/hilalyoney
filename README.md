@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Hilal Yöney · Siber Güvenlik Stajyer Adayı">
+  <img src="assets/banner.svg" width="100%" alt="Hilal Yöney · Sistem Destek · Ağ · Siber Güvenlik">
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <b>Açık olduğum roller</b> &nbsp;·&nbsp; Siber Güvenlik Stajı &nbsp;·&nbsp; Junior SOC Analyst &nbsp;·&nbsp; IT Destek / Help Desk &nbsp;·&nbsp; Sağlık BT &nbsp;·&nbsp; <i>İstanbul / Hibrit / Uzaktan</i>
+  <b>Alanlarım</b> &nbsp;·&nbsp; Sistem Destek &nbsp;·&nbsp; Ağ &nbsp;·&nbsp; Siber Güvenlik &nbsp;·&nbsp; IT Destek / Help Desk &nbsp;·&nbsp; Sağlık BT &nbsp;·&nbsp; <i>İstanbul / Hibrit / Uzaktan</i>
 </p>
 
 ---
@@ -21,7 +21,7 @@ Dokuz yıla yakın ameliyathanede **anestezi teknikeri** olarak çalıştım. İ
 
 Kariyer değişikliğimi kendim planladım. **Bilgisayar Programcılığı** önlisansını onur öğrencisi olarak bitirdim, 120 saatlik siber güvenlik eğitimi aldım, Cisco'nun Introduction to Cybersecurity kursunu tamamladım; TryHackMe'de 12 oda bitirdim, Hack The Box'ta log incelemesine dayalı Brutus senaryosunu çözdüm. Öğrendiklerimi denemek için tek başıma, **Claude Code** ile bir e-posta güvenliği ürünü geliştirdim: **Proofsender**.
 
-Mentorluk veren, yapılandırılmış bir güvenlik ekibinde **L1 SOC / güvenlik stajyeri** olarak başlamak istiyorum.
+Mentorluk veren, yapılandırılmış bir ekipte **sistem destek, ağ ve güvenlik** alanında çalışmak istiyorum.
 
 <table>
   <tr>
