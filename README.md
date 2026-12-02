@@ -19,7 +19,7 @@
 
 Dokuz yıla yakın ameliyathanede **anestezi teknikeri** olarak çalıştım. İşim, monitördeki sinyalleri sürekli izlemek, normalden sapmayı erken fark etmek, protokole uymak ve her uygulamayı kayıt altına almaktı. Bugün aynı refleksi **siber güvenliğe** taşıyorum: sinyal artık hastadan değil, sistemlerden ve e-postalardan geliyor.
 
-Kariyer değişikliğimi kendim planladım. **Bilgisayar Programcılığı** önlisansını onur öğrencisi olarak bitirdim, 120 saatlik siber güvenlik eğitimi aldım, Cisco'nun Introduction to Cybersecurity kursunu tamamladım; TryHackMe'de 12 oda bitirdim, Hack The Box'ta log incelemesine dayalı Brutus senaryosunu çözdüm. Öğrendiklerimi denemek için tek başıma, **Claude Code** ile bir e-posta güvenliği ürünü geliştirdim: **Proofsender**.
+Kariyer değişikliğimi kendim planladım. **Bilgisayar Programcılığı** önlisansını onur öğrencisi olarak bitirdim, 120 saatlik siber güvenlik eğitimi aldım, Cisco'nun Introduction to Cybersecurity ve Networking Basics kurslarını tamamladım; TryHackMe'de 12 oda bitirdim, Hack The Box'ta log incelemesine dayalı Brutus senaryosunu çözdüm. Öğrendiklerimi denemek için tek başıma, **Claude Code** ile bir e-posta güvenliği ürünü geliştirdim: **Proofsender**.
 
 Mentorluk veren, yapılandırılmış bir ekipte **sistem destek, ağ ve güvenlik** alanında çalışmak istiyorum.
 
@@ -97,6 +97,7 @@ Küçük ve orta ölçekli şirketleri iki yerden korur: **alan adının sahteci
 
 - **Bilgisayar Programcılığı (Önlisans)** · Anadolu Üniversitesi · 2024 → 2026 · mezun, GNO 3.18 / 4, **Onur Öğrencisi**
 - **Siber Güvenlik Uzmanlığı Eğitimi (120 saat)** · Unityverse Academy · Ocak 2024 · katılım belgesi; kriptografi, uygulama güvenliği, saldırı tespit sistemleri, olay yanıtı ve adli bilişim
+- **Cisco Networking Academy · Networking Basics** · Aralık 2026 · tamamlandı, 22 saat; IPv4 adresleme, ağ medyası, kablosuz erişim, protokoller
 - **Cisco Networking Academy · Introduction to Cybersecurity** · Kasım 2026 · tamamlandı
 - **TryHackMe** · [hyny](https://tryhackme.com/p/hyny) · 12 oda, Top %30 · SOC Role in Blue Team, Junior Security Analyst Intro, Defensive Security Intro, Web Application Security, Guided Pentest: Web
 - **Hack The Box** · crescent07 · **Brutus** Sherlock (Ekim 2024): auth.log ve wtmp kayıtlarından SSH kaba kuvvet saldırısı incelemesi
